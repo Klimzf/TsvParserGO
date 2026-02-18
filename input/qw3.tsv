@@ -1,0 +1,4 @@
+n	mqtt	invid	unit_guid	msg_id	text	context	class	level	area	addr	block	type	bit
+1		G-044321	01749246-95f6-57db-b7c3-2ae0e8be672f	cold7_Defrost_status	Разморозка		waiting	100	LOCAL	cold7_status.Defrost_status			
+2		G-044320	01749246-95f6-57db-b7c3-2ae0e8be673f	cold7_VentSK_status	Вентилятор		working	100	LOCAL	cold7_status.VentSK_status			
+3		G-044329	01749246-9617-585e-9e19-157ccad61ea2	cold78_Defrost_status	Разморозка		waiting	100	LOCAL	cold78_status.Defrost_status

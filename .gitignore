@@ -1,0 +1,6 @@
+*.mod
+
+.env                            
+output/             
+logs/               
+*.pdf               
